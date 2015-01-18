@@ -4,7 +4,7 @@
 Alternatively see this [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-couchdb-with-elasticsearch-on-an-ubuntu-13-10-vps) from Digital Ocean, on installing Elasticsearch on Ubuntu
 
 If you have trouble getting the couch _river to work. see [Working-ES-Docker setup](Working-ES-Docker-setup)
-or use the following Docker image dockerfile/elasticsearch with elasticsearch-river-couchdb/2.4.1
+or use this Docker image __dockerfile/elasticsearch__ with elasticsearch-river-couchdb/2.4.1
 
 
 ## Docker installation
